@@ -3,7 +3,7 @@ Welcome to the Marquitos.Icons wiki!
 <table>
 <thead>
 <tr>
-<th colspan="8">Square Icons</th>
+<th colspan="10">Square Icons</th>
 </tr>
 </thead>
 <tbody>
@@ -16,6 +16,8 @@ Welcome to the Marquitos.Icons wiki!
 <td><img src="https://github.com/MarquitosPT/Marquitos.Icons/blob/main/src/square/Last.svg" alt="Last" /></td>
 <td><img src="https://github.com/MarquitosPT/Marquitos.Icons/blob/main/src/square/LastCircle.svg" alt="LastCircle" /></td>
 <td><img src="https://github.com/MarquitosPT/Marquitos.Icons/blob/main/src/square/Menu.svg" alt="Menu" /></td>
+<td><img src="https://github.com/MarquitosPT/Marquitos.Icons/blob/main/src/square/Minus.svg" alt="Minus" /></td>
+<td><img src="https://github.com/MarquitosPT/Marquitos.Icons/blob/main/src/square/MinusSmall.svg" alt="MinusSmall" /></td>
 </tr>
 </tbody>
 </table>
@@ -23,7 +25,7 @@ Welcome to the Marquitos.Icons wiki!
 <table>
 <thead>
 <tr>
-<th colspan="8">Rounded Icons</th>
+<th colspan="10">Rounded Icons</th>
 </tr>
 </thead>
 <tbody>
@@ -36,6 +38,8 @@ Welcome to the Marquitos.Icons wiki!
 <td><img src="https://github.com/MarquitosPT/Marquitos.Icons/blob/main/src/rounded/LastRounded.svg" alt="LastRounded" /></td>
 <td><img src="https://github.com/MarquitosPT/Marquitos.Icons/blob/main/src/rounded/LastCircleRounded.svg" alt="LastCircleRounded" /></td>
 <td><img src="https://github.com/MarquitosPT/Marquitos.Icons/blob/main/src/rounded/MenuRounded.svg" alt="MenuRounded" /></td>
+<td><img src="https://github.com/MarquitosPT/Marquitos.Icons/blob/main/src/rounded/MinusRounded.svg" alt="MinusRounded" /></td>
+<td><img src="https://github.com/MarquitosPT/Marquitos.Icons/blob/main/src/rounded/MinusSmallRounded.svg" alt="MinusSmallRounded" /></td>
 </tr>
 </tbody>
 </table>
